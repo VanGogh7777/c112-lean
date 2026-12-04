@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ChallengeDomain",
+  "solution_module": "SolutionDomain",
+  "theorem_names": [
+    "C112PhysicalDomain.physical_form_domain"
+  ],
+  "definition_names": [
+    "C112PhysicalDomain.halfline",
+    "C112PhysicalDomain.HalfL2",
+    "C112PhysicalDomain.GraphPoint",
+    "C112PhysicalDomain.weightedGraph",
+    "C112PhysicalDomain.sobolevGraph",
+    "C112PhysicalDomain.zeroExtendLp",
+    "C112PhysicalDomain.positionWavefunction",
+    "C112PhysicalDomain.secondMoment"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

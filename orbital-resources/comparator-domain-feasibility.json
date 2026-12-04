@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ChallengeDomainFeasibility",
+  "solution_module": "SolutionDomainFeasibility",
+  "theorem_names": [
+    "C112PhysicalDomain.physical_form_domain",
+    "C112Pilot.Feasibility.normalized_orbital_uncertainty",
+    "C112Pilot.Feasibility.normalized_orbital_attains",
+    "C112Pilot.Feasibility.positive_density_budget_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

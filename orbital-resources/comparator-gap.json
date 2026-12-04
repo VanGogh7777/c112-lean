@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ChallengeGap",
+  "solution_module": "SolutionGap",
+  "theorem_names": [
+    "C112DRE11.uniform_exact_lower_sub_upper",
+    "C112DRE11.endpoint_30_exact_gap",
+    "C112DRE11.uniform_lower_sub_upper",
+    "C112DRE11.exact_capacity_gap_from_native_bounds"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "enable_nanoda": true
+}

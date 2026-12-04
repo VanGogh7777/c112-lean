@@ -1,0 +1,55 @@
+name = "C112Pilot"
+version = "0.1.0"
+defaultTargets = ["C112Proofs", "SolutionGap"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C112Proofs"
+srcDir = "proofs"
+roots = ["LeanPool.C112"]
+
+[[lean_lib]]
+name = "Audit"
+
+# Venue wrapper targets.
+
+[[lean_lib]]
+name = "ChallengeGap"
+
+[[lean_lib]]
+name = "SolutionGap"
+
+[[lean_lib]]
+name = "AuditGap"
+
+[[lean_lib]]
+name = "ChallengeDomain"
+
+[[lean_lib]]
+name = "SolutionDomain"
+
+[[lean_lib]]
+name = "AuditDomain"
+
+[[lean_lib]]
+name = "ChallengeFeasibility"
+
+[[lean_lib]]
+name = "SolutionFeasibility"
+
+[[lean_lib]]
+name = "AuditFeasibility"
+
+[[lean_lib]]
+name = "ChallengeDomainFeasibility"
+
+[[lean_lib]]
+name = "SolutionDomainFeasibility"
+
+[[lean_lib]]
+name = "AuditDomainFeasibility"
