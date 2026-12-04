@@ -1,0 +1,18 @@
+name: Palomar preflight for C112 continuum capacity
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/palomar-c112-continuum.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  continuum:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      request_id: c112cont0001
+      mode: full
+      options: '{"project_path":"continuum-capacity","comparator_config_path":"continuum-capacity/comparator.json","formalization_metadata_path":"continuum-capacity/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
