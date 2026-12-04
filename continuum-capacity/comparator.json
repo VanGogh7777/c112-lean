@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C112.continuumTheoremOne_verified",
+    "C112.ordinaryBandCompression_injective",
+    "C112.ordinaryBandCompression_nuclear",
+    "C112.ordinaryBandCompression_modes"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["Classical.choice", "Quot.sound", "propext"],
+  "enable_nanoda": true
+}

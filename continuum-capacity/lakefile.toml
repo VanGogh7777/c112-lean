@@ -1,0 +1,99 @@
+name = "FermionicBackflowCapacity"
+version = "0.6.0"
+defaultTargets = ["Solution"]
+requiresModuleSystem = true
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C112Proofs"
+srcDir = "proofs"
+roots = [
+  "C112AppendixABlockFiniteTrace",
+  "C112AppendixABlockLift",
+  "C112AppendixABlockTrace",
+  "C112BandCompactTools",
+  "C112BandDefinite",
+  "C112BandDefiniteJoin",
+  "C112BandModes",
+  "C112BandParity",
+  "C112BandProposition",
+  "C112BandRegulator",
+  "C112BandSpectralJoin",
+  "C112BandSquare",
+  "C112BandTransform",
+  "C112BandTransformInjectivity",
+  "C112BandTrials",
+  "C112BandUniqueness",
+  "C112ContinuumConclusion",
+  "C112Filling",
+  "C112Headline",
+  "C112HermiteBasis",
+  "C112HermiteBlockEntry",
+  "C112HermiteBlockEquation",
+  "C112HermiteCancellation",
+  "C112HermiteCrossBlock",
+  "C112HermiteCrossBlockUnitary",
+  "C112HermiteDiagonal",
+  "C112HermiteEmbeddings",
+  "C112HermiteEntryComparison",
+  "C112HermiteGeneratingDerivatives",
+  "C112HermiteMetaplecticModes",
+  "C112HermiteMoments",
+  "C112HermiteOrthonormal",
+  "C112HermitePhysicalA3",
+  "C112HermitePhysicalMatrix",
+  "C112HermiteRecurrence",
+  "C112HermiteSign",
+  "C112HermiteTraceCancellation",
+  "C112HermiteWeightedTrace",
+  "C112HermiteWeights",
+  "C112HilbertSpectralFilling",
+  "C112MetaplecticGaussian",
+  "C112OrthonormalSynthesis",
+  "C112PhysicalBandKernel",
+  "C112PhysicalBandLift",
+  "C112PhysicalBandPairing",
+  "C112PhysicalBandWaves",
+  "C112PhysicalBlockBinding",
+  "C112PhysicalCompression",
+  "C112PhysicalDilation",
+  "C112PhysicalHermiteBasis",
+  "C112PhysicalPositiveTrials",
+  "C112PhysicalProjections",
+  "C112PhysicalRotation",
+  "C112PhysicalRotationEigen",
+  "C112PhysicalThreeAngle",
+  "C112PositiveModes",
+  "C112RankOneProducts",
+  "C112RotationPhaseAngles",
+  "HilbertCompactSpectral",
+  "HilbertDensityEigenbasis",
+  "HilbertFilledObservable",
+  "HilbertFiniteParticleCompact",
+  "HilbertParticleTrace",
+  "HilbertParticleTraceBasis",
+  "HilbertPauliForms",
+  "HilbertPauliSplit",
+  "HilbertPositiveObservableTrace",
+  "HilbertPositivePartTrace",
+  "HilbertResourceCutoffs",
+  "HilbertResourceTrace",
+  "PauliTwoResources",
+]
+
+[[lean_lib]]
+name = "C112VenueModel"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

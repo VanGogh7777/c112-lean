@@ -1,0 +1,83 @@
+version: v0.5
+project:
+  name: Fermionic quantum backflow capacity and band spectrum
+  description: Finite trace of the actual continuum positive parts, positive modes, exact fermionic filling, and signed spectra of physical bounded-band compressions.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+classification:
+  arxiv:
+  - math-ph
+  - quant-ph
+  msc2020:
+  - 47A75
+  - 47B10
+  - 81Q10
+sources:
+- title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: C112 v0.6, Section 3, Theorem 1 and Proposition 1, Appendices A and B.1.
+  note: Included adopted manuscript, paper/c112_manuscript_v0_6_finaldraft.pdf.
+- title: A new approach to quantum backflow
+  authors:
+  - Markus Penz
+  - Gebhard Grübl
+  - Sabine Kreidl
+  - Peter Wagner
+  type: paper
+  id: https://arxiv.org/abs/quant-ph/0511109v1
+  relationship: background
+  note: Operator-theoretic positive-momentum backflow formulation.
+- title: How often is the coordinate of a harmonic oscillator positive?
+  authors:
+  - Boris Tsirelson
+  type: paper
+  id: https://arxiv.org/abs/quant-ph/0611147v1
+  relationship: background
+  note: Three-angle oscillator projection and Hermite half-line analysis.
+- title: Structure of fermion density matrices
+  authors:
+  - A. J. Coleman
+  type: paper
+  relationship: background
+  note: Fermionic one-body positive-contraction framework.
+status:
+  scope: Theorem 1 for the actual corrected and ordinary operators and Proposition 1 for every physical bounded band.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, Lake Comparator, and NanoDa
+    prompting_notes: AI systems assisted manuscript development and authored Lean proofs under human direction.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization as VanGogh7777.
+fidelity:
+  divergences: The dimensionless inverse Fourier coordinate is q/(2π), which preserves the position half-line sign. Extended positive trace is measured in an arbitrary Hilbert basis and is basis independent. Bounded-band nuclearity is exhibited by an explicit absolutely summable series.
+review:
+  status: agent-reviewed
+  notes: Independent joined source-fidelity review checked the literal physical operators, exact block and band identifications, positive traces, spectra, filling, and nonattainment.
+alignment:
+  statements:
+  - source: C112 v0.6, Section 3, Theorem 1, Eqs. (13)–(14), Appendices A and B.1.
+    lean: C112.continuumTheoremOne_verified
+    module: Solution
+    status: proved
+  - source: C112 v0.6, Section 3, Proposition 1, Appendix B.1.
+    lean: C112.ordinaryBandCompression_injective
+    module: Solution
+    status: proved
+  - source: C112 v0.6, Section 3, Proposition 1, Appendix B.1, Eq. (B2).
+    lean: C112.ordinaryBandCompression_nuclear
+    module: Solution
+    status: proved
+  - source: C112 v0.6, Section 3, Proposition 1, Appendix B.1.
+    lean: C112.ordinaryBandCompression_modes
+    module: Solution
+    status: proved
