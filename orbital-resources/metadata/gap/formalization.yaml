@@ -1,0 +1,81 @@
+version: v0.4
+project:
+  name: Exact low-budget affine-envelope gap in fermionic backflow
+  description: For every real R between 10 and 30 the explicit lower affine envelope exceeds the upper envelope
+    by a positive rational bound. Its exact minimum is attained at R=30. Capacities inherit the bound under
+    the explicit adjacent-chord and four-line upper-bound assumptions.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - quant-ph
+  - math-ph
+  msc2020:
+  - "81Q10"
+  - "46N50"
+sources:
+- title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
+  authors:
+  - Mark Gladden
+  type: original-proof
+  relationship: other
+  id: https://github.com/VanGogh7777/c112-lean/blob/d428734d80e3fed4e4e46d1ac862dec50c810d37/continuum-capacity/paper/c112_manuscript_v0_6_finaldraft.pdf
+  location: C112 v0.6, Theorem 2, §4.1 p. 4 Eq. (18), Appendix E.2 pp. 15–16 Eq. (E7)
+  note: Gives the exact affine-envelope gap and endpoint, with a separate conditional capacity transfer.
+- title: Quantum advantages for transportation tasks—projectiles, rockets and quantum backflow
+  authors:
+  - David Trillo
+  - Thinh P. Le
+  - Miguel Navascués
+  type: paper
+  id: https://arxiv.org/abs/2209.00725v2
+  relationship: background
+  note: Background for the phase-space transport test used to frame the resource-dependent envelope.
+- title: Quantum backflow for two identical particles
+  authors:
+  - Maximilien Barbier
+  - Arseni Goussev
+  type: paper
+  id: https://arxiv.org/abs/2412.07898v2
+  relationship: background
+  note: Prior two-particle backflow comparison, with the physical moment budgets specific to C112.
+status:
+  scope: The continuum feasibility and spectral certificate bounds remain premises of the capacity transfer.
+    The scalar statement and endpoint are exact.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, and Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: The continuum feasibility and spectral certificate bounds remain premises of the capacity transfer.
+    The scalar statement and endpoint are exact.
+review:
+  status: agent-reviewed
+  notes: Independent statement review, zero-reuse cold build, standard-axiom audit and sandboxed comparison
+    with Lean and NanoDa passed.
+alignment:
+  statements:
+  - source: C112 v0.6, Theorem 2, §4.1 p. 4 Eq. (18), Appendix E.2 pp. 15–16 Eq. (E7)
+    lean: C112DRE11.uniform_exact_lower_sub_upper
+    module: SolutionGap
+    status: proved
+  - source: C112 v0.6, Theorem 2, §4.1 p. 4 Eq. (18), Appendix E.2 pp. 15–16 Eq. (E7)
+    lean: C112DRE11.endpoint_30_exact_gap
+    module: SolutionGap
+    status: proved
+  - source: C112 v0.6, Theorem 2, §4.1 p. 4 Eq. (18), Appendix E.2 pp. 15–16 Eq. (E7)
+    lean: C112DRE11.uniform_lower_sub_upper
+    module: SolutionGap
+    status: proved
+  - source: C112 v0.6, Theorem 2, §4.1 p. 4 Eq. (18), Appendix E.2 pp. 15–16 Eq. (E7)
+    lean: C112DRE11.exact_capacity_gap_from_native_bounds
+    module: SolutionGap
+    status: proved
