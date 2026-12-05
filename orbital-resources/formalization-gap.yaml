@@ -14,8 +14,8 @@ classification:
   - quant-ph
   - math-ph
   msc2020:
-  - 81Q10
-  - 46N50
+  - "81Q10"
+  - "46N50"
 sources:
 - title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
   authors:

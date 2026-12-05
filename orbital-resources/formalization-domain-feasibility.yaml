@@ -14,8 +14,8 @@ classification:
   arxiv:
   - math-ph
   msc2020:
-  - 46E35
-  - 46N50
+  - "46E35"
+  - "46N50"
 sources:
 - title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
   authors:
