@@ -1,0 +1,73 @@
+version: v0.4
+project:
+  name: Positive-momentum domain and orbital feasibility
+  description: >-
+    The literal zero-extended Fourier form domain identifies the physical moments.
+    Three companion results give the orbital uncertainty inequality, attainment and
+    the equivalent feasibility condition for a positive-density budget.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - math-ph
+  msc2020:
+  - "46E35"
+  - "46N50"
+sources:
+- title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  id: https://github.com/VanGogh7777/c112-lean/blob/d428734d80e3fed4e4e46d1ac862dec50c810d37/continuum-capacity/paper/c112_manuscript_v0_6_finaldraft.pdf
+  location: C112 v0.6, §2.2, p. 2, Eqs. (7)–(8), and §7, p. 7 (zero extension, weighted half-line domain
+    and physical position-moment identification).
+  note: Defines the physical zero-extended Fourier form domain and its scaling in §2.2 and Appendix B.2.
+- title: A new approach to quantum backflow
+  authors:
+  - Markus Penz
+  - Gebhard Grübl
+  - Sabine Kreidl
+  - Peter Wagner
+  type: paper
+  id: https://arxiv.org/abs/quant-ph/0511109v1
+  relationship: background
+  note: Provides the operator-theoretic backflow setting in which the manuscript imposes a physical form
+    domain.
+status:
+  scope: The four statements use the same literal zero extension and physical inverse Fourier rescaling.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, and Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: The compared statement uses literal zero extension and physical inverse Fourier rescaling.
+review:
+  status: agent-reviewed
+  notes: The four-claim stock Comparator passed in Lean and NanoDa. The audit verifies the literal zero extension and wavefunction alignment.
+alignment:
+  statements:
+  - source: C112 v0.6, §2.2 p. 2 Eqs. (7)–(8), Appendix B.2 and §7 p. 7
+    lean: C112PhysicalDomain.physical_form_domain
+    module: SolutionDomainFeasibility
+    status: proved
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.normalized_orbital_uncertainty
+    module: SolutionDomainFeasibility
+    status: proved
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.normalized_orbital_attains
+    module: SolutionDomainFeasibility
+    status: proved
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.positive_density_budget_iff
+    module: SolutionDomainFeasibility
+    status: proved
