@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Sharp orbital uncertainty and one-particle budget feasibility
+  description: Every normalized finite-moment orbital satisfies EQ ≥ 9/4 and a scaled odd Gaussian attains
+    equality. For E₀>0 and Q₀≥0 a positive unit-trace Pauli density meets both physical trace budgets exactly
+    when E₀Q₀≥9/4.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - quant-ph
+  - math-ph
+  msc2020:
+  - "81Q10"
+  - "46N50"
+sources:
+- title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
+  authors:
+  - Mark Gladden
+  type: original-proof
+  relationship: other
+  id: https://github.com/VanGogh7777/c112-lean/blob/d428734d80e3fed4e4e46d1ac862dec50c810d37/continuum-capacity/paper/c112_manuscript_v0_6_finaldraft.pdf
+  location: C112 v0.6, §7 p. 7 and Appendix B.2
+  note: Gives the one-particle mean-cost and ensemble feasibility claims of §7 and Appendix B.2.
+- title: Probability backflow and a new dimensionless quantum number
+  authors:
+  - A. J. Bracken
+  - G. F. Melloy
+  type: paper
+  id: https://doi.org/10.1088/0305-4470/27/6/040
+  relationship: background
+  note: Provides the one-particle backflow setting. C112 adds two explicit physical mean-moment constraints.
+status:
+  scope: The budgets are ensemble-mean physical form traces. The comparison keeps positivity, normalization
+    and finite-moment hypotheses.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, and Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: The budgets are ensemble-mean physical form traces. The comparison keeps positivity, normalization
+    and finite-moment hypotheses.
+review:
+  status: agent-reviewed
+  notes: Independent statement review, zero-reuse cold build, standard-axiom audit and sandboxed comparison
+    with Lean and NanoDa passed.
+alignment:
+  statements:
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.normalized_orbital_uncertainty
+    module: SolutionFeasibility
+    status: proved
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.normalized_orbital_attains
+    module: SolutionFeasibility
+    status: proved
+  - source: C112 v0.6, §7 p. 7 and Appendix B.2
+    lean: C112Pilot.Feasibility.positive_density_budget_iff
+    module: SolutionFeasibility
+    status: proved
