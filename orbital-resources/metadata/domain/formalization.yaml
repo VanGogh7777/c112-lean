@@ -1,0 +1,61 @@
+version: v0.4
+project:
+  name: Physical moment domain for positive-momentum orbitals
+  description: Finite physical moments characterize the closed weighted Dirichlet graph for positive-half-line
+    L² orbitals. The graph has the compact-interior smooth H¹₀ characterization and the position moment equals
+    the squared derivative norm.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - quant-ph
+  - math-ph
+  msc2020:
+  - "81Q10"
+  - "46N50"
+sources:
+- title: Finite capacity and resource-dependent particle-number advantage in fermionic quantum backflow
+  authors:
+  - Mark Gladden
+  type: original-proof
+  relationship: other
+  id: https://github.com/VanGogh7777/c112-lean/blob/d428734d80e3fed4e4e46d1ac862dec50c810d37/continuum-capacity/paper/c112_manuscript_v0_6_finaldraft.pdf
+  location: C112 v0.6, §2.2 p. 2 Eqs. (7)–(8), Appendix B.2 and §7 p. 7
+  note: Defines the physical zero-extended Fourier form domain and its scaling in §2.2 and Appendix B.2.
+- title: A new approach to quantum backflow
+  authors:
+  - Markus Penz
+  - Gebhard Grübl
+  - Sabine Kreidl
+  - Peter Wagner
+  type: paper
+  id: https://arxiv.org/abs/quant-ph/0511109v1
+  relationship: background
+  note: Provides the operator-theoretic backflow setting in which the manuscript imposes a physical form
+    domain.
+status:
+  scope: The compared statement uses literal zero extension and physical inverse Fourier rescaling.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, and Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: The compared statement uses literal zero extension and physical inverse Fourier rescaling.
+review:
+  status: agent-reviewed
+  notes: Independent statement review, zero-reuse cold build, standard-axiom audit and sandboxed comparison
+    with Lean and NanoDa passed.
+alignment:
+  statements:
+  - source: C112 v0.6, §2.2 p. 2 Eqs. (7)–(8), Appendix B.2 and §7 p. 7
+    lean: C112PhysicalDomain.physical_form_domain
+    module: SolutionDomain
+    status: proved
